@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Raj Kumar",
+      "email": "raj@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "status": "online"
+    },
+    {
+      "id": 2,
+      "name": "Priya Singh",
+      "email": "priya@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "status": "online"
+    },
+    {
+      "id": 3,
+      "name": "Amit Patel",
+      "email": "amit@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "status": "offline"
+    },
+    {
+      "id": 4,
+      "name": "Neha Verma",
+      "email": "neha@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "status": "online"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "userId": 1,
+      "text": "Namaste! How are you?",
+      "timestamp": "2026-01-30T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "text": "I'm doing great! How about you?",
+      "timestamp": "2026-01-30T10:31:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "text": "All good! Let's catch up soon",
+      "timestamp": "2026-01-30T10:32:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "text": "Hey everyone! 👋",
+      "timestamp": "2026-01-30T10:33:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "text": "Hi! Nice to meet you all",
+      "timestamp": "2026-01-30T10:34:00Z"
+    }
+  ],
+  "chats": [
+    {
+      "id": 1,
+      "name": "Raj Kumar",
+      "lastMessage": "All good! Let's catch up soon",
+      "timestamp": "2026-01-30T10:32:00Z",
+      "unread": 0,
+      "avatar": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": 2,
+      "name": "Priya Singh",
+      "lastMessage": "I'm doing great! How about you?",
+      "timestamp": "2026-01-30T10:31:00Z",
+      "unread": 2,
+      "avatar": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": 3,
+      "name": "Amit Patel",
+      "lastMessage": "Hey everyone! 👋",
+      "timestamp": "2026-01-30T10:33:00Z",
+      "unread": 0,
+      "avatar": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": 4,
+      "name": "Neha Verma",
+      "lastMessage": "Hi! Nice to meet you all",
+      "timestamp": "2026-01-30T10:34:00Z",
+      "unread": 1,
+      "avatar": "https://i.pravatar.cc/150?img=4"
+    }
+  ]
+}
