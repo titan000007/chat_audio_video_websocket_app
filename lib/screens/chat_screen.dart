@@ -29,6 +29,7 @@ class _ChatScreenState extends State<ChatScreen> {
         if (mounted) {
           setState(() {
             _isInitialized = true;
+
           });
         }
       });
